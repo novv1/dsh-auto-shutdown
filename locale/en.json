@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Shut down after tasks",
+    "description": "After all monitored work finishes, shuts down Windows following a cancellable one-minute countdown. Use the 'Shut down after tasks' control below the composer, or type /shutdown and /shutdown cancel. New work during the countdown aborts it and waits again. It monitors running DSH agents (including subagents), background jobs, and active armed goals; it does not wait for future scheduled tasks, terminals, or other apps. Closing DSH cancels the plan."
+  }
+}

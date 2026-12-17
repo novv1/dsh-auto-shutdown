@@ -1,0 +1,9 @@
+# 任务全部结束后自动关机：默认等待完成后倒计时 60 秒，可随时取消。
+# countdownSeconds 允许 5–3600 的整数；无效值会回落到 60。
+# dryRun 仅供演练 UI，改为 true 时绝不调用 shutdown.exe。
+- insert:
+    - id: auto-shutdown
+      name: dsh-auto-shutdown
+      config:
+        countdownSeconds: 60
+        dryRun: false
