@@ -1,5 +1,7 @@
 # 任务结束自动关机（dsh-auto-shutdown）
 
+[English](README.en.md) | 简体中文
+
 一个 DeepSeek Harness 插件：晚上挂着跑任务时可以放心离开。它会在**所有受监视的任务都结束后**再等 60 秒，然后调用 Windows 关机；这 60 秒内随时可以点击取消。
 
 ## 安装
